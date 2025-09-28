@@ -1,0 +1,101 @@
+:root {
+  --very-dark-grayish-blue: hsl(217, 19%, 35%);
+  --desaturated-dark-blue: hsl(214, 17%, 51%);
+  --grayish-blue: hsl(212, 23%, 69%);
+  --light-grayish-blue: hsl(210, 46%, 95%);
+}
+body {
+  line-height: 1.5;
+  background-color: #ecf2f8;
+  font-size: 13px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500; /* nebo 700 podle potřeby */
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+.card {
+  display: flex;
+  background-color: white;
+  padding: 25px;
+  min-width: 300px;
+  height: 250px;
+  border-radius: 50px;
+}
+.drawers-image{
+  width: 250px;
+  margin-right: 10px;
+}
+.avatar-icon {
+  display: inline-flex;
+  max-width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+.inline {
+  display: inline-flex;
+}
+.profile {
+  display: flex;
+  align-items: center;
+}
+h1,
+p { margin: 7px;}
+.description {
+  margin-bottom: 20px;
+}
+.flex {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+
+}
+.share-button {
+  margin-left: 50px;
+  min-width: 50px;
+  min-height: 30px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  color: black;
+  transition: 0.15s;
+}
+.share-button:hover{
+  background-color: black;
+  color: white;
+}
+.icon-share{
+  min-height: 20px;
+  min-width: 20px;
+}
+.share-container-button {
+  display: flex;
+  gap: 10px;
+  transform-origin: top center;
+  transition: transform 0.2s ease;
+  position: absolute;
+  right: 50px;
+  top: 50%;
+  transform: translateY(-50%) scale(0);
+}
+.image {
+  max-width: 100%;
+}
+.share-container-button.show {
+  position: absolute;
+  right: 10px;
+  bottom: -10px;
+  background-color: #48556a;
+  transform: translateY(-200%) scale(1); /* zobrazí ikonky */}
+  .share-container-button a img {
+  width: 24px;
+  height: 24px;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.share-container-button a img:hover {
+  transform: scale(1.2); /* efekt při hoveru */
+}
